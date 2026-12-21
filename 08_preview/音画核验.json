@@ -1,0 +1,221 @@
+{
+  "film": "ear",
+  "self_test": false,
+  "source_frames": 240,
+  "source_bit_depth": 16,
+  "png_crc_checked": 240,
+  "distinct_source_files": 240,
+  "stems_max_abs_error": 0.0,
+  "vse_relocation": {
+    "blender": "4.5.17 LTS",
+    "movie": "//..\\07_output\\CloseBefore",
+    "source": "//..\\04_render\\SH010\\",
+    "mix": "//..\\06_audio\\mix.wav",
+    "frames": 240,
+    "audio_frames": 240,
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "fps": 24,
+    "input_space": "sRGB",
+    "transform": "Standard",
+    "relative_paths": true,
+    "libraries": 0,
+    "muted_stems": [
+      "MECHANICS",
+      "AIR",
+      "PULSE",
+      "HARMONY"
+    ],
+    "markers": {
+      "盒缝": 1,
+      "解锁": 6,
+      "开盖": 13,
+      "到位": 54,
+      "左耳弹起": 60,
+      "右耳弹起": 66,
+      "左侧金光": 106,
+      "环绕": 120,
+      "右侧金光": 131,
+      "左耳入槽": 178,
+      "右耳入槽": 184,
+      "合盖": 222,
+      "结束": 240
+    },
+    "exported_frames": 240
+  },
+  "vse_samples_beyond_out": 768,
+  "vse_sound": {
+    "verified_samples": 480000,
+    "trailing_samples": 0,
+    "correlation": [
+      1.0,
+      1.0
+    ],
+    "lag_samples": [
+      0,
+      0
+    ],
+    "max_abs_error": 0.0
+  },
+  "master": {
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "fps": 24,
+    "decoded_frames": 240,
+    "duration_s": 10,
+    "first_pts_s": 0.0,
+    "last_pts_s": 9.958333,
+    "color": "BT.709 limited",
+    "video": "h264",
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "average_kbps": 18308.4,
+    "sound": {
+      "verified_samples": 480000,
+      "trailing_samples": 256,
+      "correlation": [
+        0.9998921315460387,
+        0.9998558710031241
+      ],
+      "lag_samples": [
+        0,
+        0
+      ],
+      "max_abs_error": 0.17259740829467773
+    },
+    "sha256": "0e15998e2ee62da18e90544f3be95d3513b48cc85384233c8a31edb82310d85e"
+  },
+  "preview": {
+    "dimensions": [
+      960,
+      540
+    ],
+    "fps": 24,
+    "decoded_frames": 240,
+    "duration_s": 10,
+    "first_pts_s": 0.0,
+    "last_pts_s": 9.958333,
+    "color": "BT.709 limited",
+    "video": "h264",
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "average_kbps": 1623.9,
+    "sound": {
+      "verified_samples": 480000,
+      "trailing_samples": 256,
+      "correlation": [
+        0.998928484370972,
+        0.9988579840317324
+      ],
+      "lag_samples": [
+        0,
+        0
+      ],
+      "max_abs_error": 0.25838103890419006
+    },
+    "sha256": "9475dede6bddf0e102257e70497a9d36b3e51e2536f179f53dd017360daf87e6"
+  },
+  "picture_checks": [
+    {
+      "frame": 1,
+      "vse_max_abs_error_u16": 1,
+      "vse_mae_u16": 0.10493,
+      "master_mae_u8": 0.9088,
+      "master_psnr_db": 43.1
+    },
+    {
+      "frame": 6,
+      "vse_max_abs_error_u16": 1,
+      "vse_mae_u16": 0.13341,
+      "master_mae_u8": 1.0003,
+      "master_psnr_db": 42.73
+    },
+    {
+      "frame": 54,
+      "vse_max_abs_error_u16": 1,
+      "vse_mae_u16": 0.02878,
+      "master_mae_u8": 0.7773,
+      "master_psnr_db": 44.06
+    },
+    {
+      "frame": 60,
+      "vse_max_abs_error_u16": 1,
+      "vse_mae_u16": 0.02912,
+      "master_mae_u8": 0.8233,
+      "master_psnr_db": 43.98
+    },
+    {
+      "frame": 66,
+      "vse_max_abs_error_u16": 1,
+      "vse_mae_u16": 0.02981,
+      "master_mae_u8": 0.8304,
+      "master_psnr_db": 44.54
+    },
+    {
+      "frame": 106,
+      "vse_max_abs_error_u16": 1,
+      "vse_mae_u16": 0.09223,
+      "master_mae_u8": 0.8182,
+      "master_psnr_db": 45.77
+    },
+    {
+      "frame": 120,
+      "vse_max_abs_error_u16": 1,
+      "vse_mae_u16": 0.11449,
+      "master_mae_u8": 0.8437,
+      "master_psnr_db": 44.76
+    },
+    {
+      "frame": 131,
+      "vse_max_abs_error_u16": 1,
+      "vse_mae_u16": 0.12605,
+      "master_mae_u8": 0.9138,
+      "master_psnr_db": 43.92
+    },
+    {
+      "frame": 178,
+      "vse_max_abs_error_u16": 1,
+      "vse_mae_u16": 0.30036,
+      "master_mae_u8": 0.9574,
+      "master_psnr_db": 43.79
+    },
+    {
+      "frame": 184,
+      "vse_max_abs_error_u16": 1,
+      "vse_mae_u16": 0.22932,
+      "master_mae_u8": 1.0225,
+      "master_psnr_db": 43.07
+    },
+    {
+      "frame": 222,
+      "vse_max_abs_error_u16": 1,
+      "vse_mae_u16": 0.49452,
+      "master_mae_u8": 1.0605,
+      "master_psnr_db": 42.61
+    },
+    {
+      "frame": 240,
+      "vse_max_abs_error_u16": 1,
+      "vse_mae_u16": 0.50557,
+      "master_mae_u8": 1.3074,
+      "master_psnr_db": 40.09
+    }
+  ],
+  "all_frames": {
+    "frames": 240,
+    "comparison_size": [
+      160,
+      90
+    ],
+    "mean_error_u8": 0.38437,
+    "worst_frame": 237,
+    "worst_mean_error_u8": 0.56579
+  },
+  "verified": true
+}

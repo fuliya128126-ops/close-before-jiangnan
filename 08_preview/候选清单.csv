@@ -1,0 +1,2 @@
+﻿片名,产品,内容,时长（秒）,帧范围,帧率,分辨率,序列,制作软件,渲染与色彩,外部后期,源工程,剪辑工程,有声成片,授权附件状态
+合上之前-江南版,无线耳机,充电盒开合、双耳错峰弹出、环绕展示与磁吸入槽,10,1–240,24,1920 × 1080,16 位 RGB PNG,Blender 4.5.17 LTS,Cycles / AgX,Blender 内置剪辑和合成，FFmpeg 编码，未用其他剪辑软件,01_project/CloseBefore.blend,05_edit/CloseBefore_Edit.blend,07_output/CloseBefore.mp4,授权事项待双方确认及签署
